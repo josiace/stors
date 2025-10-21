@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SETG Stors — Téléchargez nos applications Android</title>
+  <meta name="description" content="SETG Stors (stors) — Téléchargement d'applications Android développées par SETG.">
+  <link rel="icon" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div class="titles">
+          <h1>SETG Stors</h1>
+          <p class="subtitle">Téléchargez nos applications Android</p>
+        </div>
+      </div>
+      <div class="search">
+        <input id="searchInput" type="search" placeholder="Rechercher une application..." aria-label="Rechercher">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="appsSection">
+      <div id="appsGrid" class="apps-grid" aria-live="polite"></div>
+      <div id="emptyState" class="empty-state" hidden>Aucune application ne correspond à votre recherche.</div>
+      <div id="loading" class="loading">Chargement…</div>
+      <div id="error" class="error" hidden>Impossible de charger la liste des applications. Réessayez plus tard.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> SETG Stors. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  
+</body>
+<!-- Développé pour SETG Stors (stors) -->
+</html>
+
+
